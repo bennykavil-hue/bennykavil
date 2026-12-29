@@ -1,480 +1,305 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="author" content="Benny Antony K">
-  <meta name="keywords" content="Benny, Benny Kavil, Kavil, Benny Antony, IT Professional, IT Training, Kollam">
-  <meta name="description"
-    content="Benny Antony K — IT professional since 1986. IT services, digital solutions and online software training.">
-  <meta property="og:title" content="Benny Antony K — IT Professional since 1986">
-  <meta property="og:description" content="IT services and online training, built on 30+ years of hands-on experience.">
-  <meta property="og:image" content="http://www.geocities.ws/bennykavil/images/myphoto.jpg">
-  <meta property="og:type" content="profile">
-  <title>Benny Antony K | IT Professional Profile</title>
-  <link rel="icon" href="http://www.geocities.ws/bennykavil/images/myphoto.jpg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap"
-    rel="stylesheet">
+  <meta name="description" content="Benny Antony K — IT professional since 1986, software and website developer, MS Office, Photoshop, DTP specialist, online trainer and freelance IT consultant.">
+  <meta name="theme-color" content="#10233f">
+  <title>Benny Antony K | IT Professional & Digital Solutions</title>
   <style>
     :root {
-      --navy: #101b2d;
-      --paper: #f6f3ec;
-      --card: #ffffff;
-      --teal: #1e6e76;
-      --amber: #c4863a;
-      --ink: #232b33;
-      --muted: #647079;
-      --line: #dcd6c8;
-      --radius: 4px;
+      --navy: #10233f;
+      --blue: #1769aa;
+      --cyan: #21a6a8;
+      --ink: #1c2a3a;
+      --muted: #627184;
+      --paper: #ffffff;
+      --soft: #f3f7fb;
+      --line: #e1e8f0;
+      --gold: #e8b65a;
+      --radius: 18px;
+      --shadow: 0 14px 38px rgba(16,35,63,.10);
     }
-
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
-      background: var(--paper);
-      color: var(--ink);
-      font-family: 'IBM Plex Sans', sans-serif;
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
+      margin: 0; color: var(--ink); background: var(--soft);
+      font-family: Inter, "Segoe UI", Arial, sans-serif; line-height: 1.65;
     }
-
-    a {
-      color: var(--teal);
-      text-decoration: none;
-    }
-
-    a:hover,
-    a:focus-visible {
-      text-decoration: underline;
-    }
-
-    :focus-visible {
-      outline: 2px solid var(--teal);
-      outline-offset: 3px;
-    }
-
-    .wrap {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 0 24px;
-    }
-
-    /* Header / nav */
+    a { color: inherit; }
+    .container { width: min(1120px, calc(100% - 36px)); margin: 0 auto; }
+    .topbar { background: var(--navy); color: #eaf2fb; font-size: .9rem; }
+    .topbar-inner { display:flex; justify-content:space-between; gap:14px; padding:9px 0; flex-wrap:wrap; }
+    .topbar a { color:#fff; text-decoration:none; }
     header {
-      background: var(--navy);
-      color: #f0ede4;
-      position: sticky;
-      top: 0;
-      z-index: 10;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      background: linear-gradient(125deg, #10233f 0%, #174d78 58%, #167f88 100%);
+      color: white; overflow:hidden; position:relative;
     }
-
-    .header-inner {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 14px 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      flex-wrap: wrap;
+    header:after {
+      content:""; position:absolute; width:440px; height:440px; border:1px solid rgba(255,255,255,.13);
+      border-radius:50%; right:-140px; top:-230px; box-shadow:0 0 0 48px rgba(255,255,255,.035),0 0 0 100px rgba(255,255,255,.025);
     }
-
-    .brand {
-      font-family: 'Fraunces', serif;
-      font-weight: 600;
-      font-size: 19px;
-      letter-spacing: 0.2px;
-      color: #f7f4ea;
+    nav { display:flex; justify-content:space-between; align-items:center; gap:20px; padding:18px 0; position:relative; z-index:1; }
+    .brand { font-weight:800; letter-spacing:.3px; font-size:1.05rem; }
+    .navlinks { display:flex; gap:22px; flex-wrap:wrap; }
+    .navlinks a { text-decoration:none; color:#eaf4ff; font-size:.92rem; }
+    .navlinks a:hover { color:var(--gold); }
+    .hero { display:grid; grid-template-columns:1.45fr .75fr; align-items:center; gap:50px; padding:62px 0 76px; position:relative; z-index:1; }
+    .eyebrow { color:#a9e8e5; text-transform:uppercase; letter-spacing:2px; font-size:.78rem; font-weight:800; }
+    h1 { font-size:clamp(2.6rem, 6vw, 4.7rem); line-height:1.06; margin:12px 0 14px; letter-spacing:-1.8px; }
+    .hero h2 { font-size:clamp(1.08rem,2.5vw,1.5rem); font-weight:500; color:#dceaf8; margin:0 0 18px; }
+    .hero p { max-width:690px; color:#e2edf7; font-size:1.04rem; margin:0 0 25px; }
+    .hero-actions { display:flex; gap:12px; flex-wrap:wrap; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; padding:12px 19px; border-radius:999px; font-weight:750; text-decoration:none; transition:.2s; }
+    .btn-primary { background:var(--gold); color:#18283b; }
+    .btn-outline { border:1px solid rgba(255,255,255,.65); color:#fff; }
+    .btn:hover { transform:translateY(-2px); }
+    .portrait-wrap { justify-self:center; padding:10px; border:1px solid rgba(255,255,255,.35); border-radius:26px; background:rgba(255,255,255,.10); box-shadow:0 24px 55px rgba(0,0,0,.22); }
+    .portrait { display:block; width:min(270px, 62vw); aspect-ratio:277/355; object-fit:cover; border-radius:18px; }
+    .availability { display:inline-flex; align-items:center; gap:9px; margin-top:22px; padding:8px 13px; border:1px solid rgba(169,232,229,.42); border-radius:999px; color:#dffaf4; font-size:.9rem; }
+    .dot { width:9px; height:9px; border-radius:50%; background:#65e0a4; box-shadow:0 0 0 4px rgba(101,224,164,.16); }
+    section { padding:70px 0; }
+    .section-head { max-width:720px; margin-bottom:30px; }
+    .kicker { color:var(--blue); text-transform:uppercase; font-size:.76rem; letter-spacing:1.8px; font-weight:850; }
+    h2.section-title { font-size:clamp(1.8rem,4vw,2.55rem); line-height:1.15; color:var(--navy); margin:7px 0 12px; letter-spacing:-.7px; }
+    .section-head p { color:var(--muted); margin:0; }
+    .about-grid { display:grid; grid-template-columns:1.3fr .7fr; gap:24px; }
+    .panel, .card { background:var(--paper); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); }
+    .panel { padding:28px; }
+    .panel p:first-child { margin-top:0; }
+    .facts { display:grid; gap:13px; }
+    .fact { padding:17px 19px; background:#f8fbfe; border:1px solid var(--line); border-radius:14px; }
+    .fact strong { display:block; color:var(--navy); font-size:1.45rem; line-height:1.2; }
+    .fact span { color:var(--muted); font-size:.9rem; }
+    .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:17px; }
+    .card { padding:22px; box-shadow:none; }
+    .card .symbol { width:43px; height:43px; display:grid; place-items:center; border-radius:13px; background:#eaf4fb; color:var(--blue); font-size:1.25rem; margin-bottom:13px; }
+    .card h3 { margin:0 0 7px; color:var(--navy); font-size:1.08rem; }
+    .card p { margin:0; color:var(--muted); font-size:.94rem; }
+    .soft-section { background:#eaf1f7; }
+    .skill-list { display:flex; flex-wrap:wrap; gap:10px; }
+    .skill { padding:9px 14px; background:white; border:1px solid #d8e4ef; border-radius:999px; font-size:.93rem; font-weight:650; color:#24415e; }
+    .timeline { display:grid; gap:17px; }
+    .timeline-item { display:grid; grid-template-columns:145px 1fr; gap:20px; background:white; border:1px solid var(--line); border-radius:15px; padding:21px; }
+    .timeline-year { color:var(--blue); font-weight:800; }
+    .timeline-item h3 { margin:0 0 5px; color:var(--navy); }
+    .timeline-item p { margin:0; color:var(--muted); }
+    .project-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; }
+    .project { padding:23px; background:#fff; border:1px solid var(--line); border-radius:16px; }
+    .project h3 { margin:0 0 7px; color:var(--navy); }
+    .project p { margin:0 0 13px; color:var(--muted); }
+    .text-link { color:var(--blue); font-weight:750; text-decoration:none; }
+    .text-link:hover { text-decoration:underline; }
+    .youtube-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; }
+    .youtube { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:22px; background:#fff; border:1px solid var(--line); border-radius:16px; }
+    .youtube h3 { margin:0 0 4px; color:var(--navy); }
+    .youtube p { margin:0; color:var(--muted); font-size:.92rem; }
+    .yt-icon { font-size:1.7rem; color:#d32626; }
+    .availability-box { background:linear-gradient(120deg,var(--navy),#176b83); color:#fff; border-radius:22px; padding:34px; display:grid; grid-template-columns:1.2fr .8fr; gap:25px; align-items:center; }
+    .availability-box h2 { margin:0 0 9px; font-size:clamp(1.7rem,4vw,2.35rem); line-height:1.15; }
+    .availability-box p { color:#dcebf5; margin:0; }
+    .hours { padding:19px; border-radius:15px; background:rgba(255,255,255,.11); border:1px solid rgba(255,255,255,.2); }
+    .hours strong { display:block; font-size:1.9rem; color:#ffe0a0; }
+    .contact-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:15px; }
+    .contact-item { background:#fff; border:1px solid var(--line); border-radius:15px; padding:19px; }
+    .contact-item small { display:block; color:var(--muted); margin-bottom:4px; }
+    .contact-item a { color:var(--navy); font-weight:750; text-decoration:none; overflow-wrap:anywhere; }
+    footer { background:#0c1b30; color:#c7d5e5; padding:25px 0; text-align:center; font-size:.9rem; }
+    footer p { margin:4px 0; }
+    @media (max-width:800px) {
+      .hero, .about-grid, .availability-box { grid-template-columns:1fr; }
+      .hero { gap:30px; padding:45px 0 55px; }
+      .portrait-wrap { grid-row:1; }
+      .portrait { width:205px; }
+      .cards { grid-template-columns:repeat(2,1fr); }
+      .navlinks { gap:12px; }
+      .contact-grid { grid-template-columns:1fr; }
     }
-
-    nav {
-      display: flex;
-      gap: 18px;
-      flex-wrap: wrap;
-      font-size: 14px;
-    }
-
-    nav a {
-      color: #c9d2da;
-    }
-
-    nav a:hover,
-    nav a:focus-visible {
-      color: #ffffff;
-      text-decoration: none;
-      border-bottom: 1px solid var(--amber);
-    }
-
-    /* Hero */
-    .hero {
-      padding: 64px 24px 48px;
-      max-width: 720px;
-      margin: 0 auto;
-    }
-
-    .eyebrow {
-      font-family: 'IBM Plex Mono', monospace;
-      font-size: 13px;
-      color: var(--teal);
-      margin-bottom: 14px;
-    }
-
-    .hero h1 {
-      font-family: 'Fraunces', serif;
-      font-weight: 700;
-      font-size: clamp(32px, 8vw, 46px);
-      line-height: 1.08;
-      color: var(--navy);
-      max-width: 11ch;
-    }
-
-    .hero .role {
-      margin-top: 10px;
-      font-size: 17px;
-      color: var(--muted);
-    }
-
-    .hero .pitch {
-      margin-top: 22px;
-      font-size: 16px;
-      max-width: 56ch;
-    }
-
-    section {
-      padding: 44px 24px;
-      max-width: 720px;
-      margin: 0 auto;
-      border-top: 1px solid var(--line);
-    }
-
-    section:first-of-type {
-      border-top: none;
-    }
-
-    h2 {
-      font-family: 'Fraunces', serif;
-      font-weight: 600;
-      font-size: 22px;
-      color: var(--navy);
-      margin-bottom: 22px;
-    }
-
-    section>p {
-      max-width: 62ch;
-      color: var(--ink);
-    }
-
-    /* Skills */
-    .skills-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .skill-tag {
-      font-family: 'IBM Plex Mono', monospace;
-      font-size: 13px;
-      padding: 7px 12px;
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      color: var(--navy);
-    }
-
-    /* Timeline (Education) */
-    .timeline {
-      list-style: none;
-    }
-
-    .timeline li {
-      display: flex;
-      gap: 18px;
-      padding-bottom: 22px;
-      position: relative;
-    }
-
-    .timeline li:not(:last-child)::before {
-      content: "";
-      position: absolute;
-      left: 56px;
-      top: 22px;
-      bottom: 0;
-      width: 1px;
-      background: var(--line);
-    }
-
-    .timeline .year {
-      flex: 0 0 56px;
-      font-family: 'IBM Plex Mono', monospace;
-      font-size: 13px;
-      color: var(--teal);
-      padding-top: 2px;
-    }
-
-    .timeline .detail h3 {
-      font-size: 16px;
-      font-weight: 600;
-      color: var(--navy);
-      margin-bottom: 2px;
-    }
-
-    .timeline .detail p {
-      font-size: 14px;
-      color: var(--muted);
-    }
-
-    /* Projects */
-    .project-list {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .project {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-left: 3px solid var(--teal);
-      border-radius: var(--radius);
-      padding: 16px 18px;
-    }
-
-    .project h3 {
-      font-size: 16px;
-      font-weight: 600;
-      margin-bottom: 4px;
-    }
-
-    .project h3 a {
-      color: var(--navy);
-    }
-
-    .project p {
-      font-size: 14px;
-      color: var(--muted);
-    }
-
-    .project ul {
-      list-style: none;
-      margin-top: 8px;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-
-    .project ul a {
-      font-size: 14px;
-    }
-
-    /* Availability + contact band */
-    .contact-band {
-      background: var(--navy);
-      color: #f0ede4;
-    }
-
-    .contact-band h2 {
-      color: #f7f4ea;
-    }
-
-    .contact-band p {
-      color: #c9d2da;
-    }
-
-    .availability-note {
-      display: inline-block;
-      font-family: 'IBM Plex Mono', monospace;
-      font-size: 13px;
-      color: var(--amber);
-      border: 1px solid rgba(196, 134, 58, 0.5);
-      border-radius: var(--radius);
-      padding: 6px 12px;
-      margin-bottom: 20px;
-    }
-
-    .contact-links {
-      margin-top: 18px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      font-size: 15px;
-    }
-
-    .contact-links a {
-      color: #f0ede4;
-    }
-
-    .contact-links a:hover,
-    .contact-links a:focus-visible {
-      color: var(--amber);
-    }
-
-    footer {
-      text-align: center;
-      padding: 20px 24px;
-      font-size: 13px;
-      color: var(--muted);
-      background: var(--paper);
-    }
-
-    @media (max-width:480px) {
-      .hero {
-        padding: 48px 20px 36px;
-      }
-
-      section {
-        padding: 36px 20px;
-      }
-
-      .timeline li {
-        gap: 12px;
-      }
-
-      .timeline .year {
-        flex-basis: 44px;
-        font-size: 12px;
-      }
-
-      .timeline li:not(:last-child)::before {
-        left: 44px;
-      }
+    @media (max-width:540px) {
+      .container { width:min(100% - 26px,1120px); }
+      nav { align-items:flex-start; flex-direction:column; }
+      .navlinks { font-size:.86rem; }
+      section { padding:52px 0; }
+      .cards, .project-grid, .youtube-grid { grid-template-columns:1fr; }
+      .timeline-item { grid-template-columns:1fr; gap:4px; }
+      .panel, .card { padding:20px; }
+      .availability-box { padding:25px; }
+      .topbar-inner { justify-content:center; }
     }
   </style>
 </head>
-
 <body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>IT Professional • Since 1986</span>
+      <span><a href="mailto:bennykavil@gmail.com">bennykavil@gmail.com</a> &nbsp;|&nbsp; <a href="tel:+919745397722">+91 97453 97722</a></span>
+    </div>
+  </div>
 
-  <header>
-    <div class="header-inner">
-      <span class="brand">Benny Antony K</span>
-      <nav>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#education">Education</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
+  <header id="home">
+    <div class="container">
+      <nav aria-label="Main navigation">
+        <div class="brand">BENNY ANTONY K</div>
+        <div class="navlinks">
+          <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a>
+          <a href="#projects">Projects</a><a href="#education">Education</a><a href="#teaching">YouTube</a><a href="#contact">Contact</a>
+        </div>
       </nav>
+      <div class="hero">
+        <div>
+          <div class="eyebrow">Experience • Technology • Practical Solutions</div>
+          <h1>Benny Antony K</h1>
+          <h2>IT Professional | Software & Web Developer | Digital Solutions Consultant | Online Trainer</h2>
+          <p>Bringing practical IT knowledge and professional experience since 1986 to software, websites, digital publishing, office productivity, creative work and online learning.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Discuss a Project</a>
+            <a class="btn btn-outline" href="https://wa.me/919745397722" target="_blank" rel="noopener">WhatsApp Me</a>
+          </div>
+          <div class="availability"><span class="dot"></span> Open to freelance and remote assignments</div>
+        </div>
+        <div class="portrait-wrap">
+          <img class="portrait" src="data:image/webp;base64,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" alt="Portrait of Benny Antony K">
+        </div>
+      </div>
     </div>
   </header>
 
   <main>
-    <div class="hero">
-      <div class="eyebrow">IT professional since 1986</div>
-      <h1>Benny Antony K</h1>
-      <p class="role">IT Services &amp; Online Software Training</p>
-      <p class="pitch">Three decades of hands-on IT experience — from mainframe-era EDP management to building
-        and running online services for clients across India.</p>
-    </div>
-
     <section id="about">
-      <h2>About</h2>
-      <p>IT professional since 1986 with experience across a wide range of software projects and packages.
-        Ran an IT training institute for close to 30 years, teaching a range of software packages to students
-        and professionals. Earlier in his career, worked as an EDP Manager in Mumbai for 10 years.</p>
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">A little about me</div>
+          <h2 class="section-title">Four decades of learning, teaching and working with technology.</h2>
+          <p>A broad professional background that brings together technical skills, business understanding and the ability to explain technology clearly.</p>
+        </div>
+        <div class="about-grid">
+          <div class="panel">
+            <p>I am an IT professional whose career began in 1986. My experience spans business computing, software applications, website development, digital services and computer education.</p>
+            <p>I worked as an EDP Manager in Mumbai for ten years and later ran an IT training institute for close to 30 years, teaching software packages to students and professionals. I now welcome suitable freelance, remote and project-based opportunities where I can put this experience to practical use.</p>
+            <p>I am comfortable working independently, supporting clients online, developing and maintaining websites, helping users with office and creative applications, and providing online coaching.</p>
+          </div>
+          <div class="facts">
+            <div class="fact"><strong>Since 1986</strong><span>Professional IT experience</span></div>
+            <div class="fact"><strong>10 years</strong><span>EDP management experience in Mumbai</span></div>
+            <div class="fact"><strong>Nearly 30 years</strong><span>IT training institute experience</span></div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section id="skills">
-      <h2>Skills</h2>
-      <div class="skills-list">
-        <span class="skill-tag">HTML</span>
-        <span class="skill-tag">CSS</span>
-        <span class="skill-tag">JavaScript</span>
-        <span class="skill-tag">PHP</span>
-        <span class="skill-tag">SQL</span>
-        <span class="skill-tag">Digital Marketing</span>
+    <section class="soft-section" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">Skills & capabilities</div>
+          <h2 class="section-title">Practical skills for everyday business and digital needs.</h2>
+          <p>Available for work involving the following applications and technologies.</p>
+        </div>
+        <div class="cards">
+          <article class="card"><div class="symbol">▦</div><h3>MS Office</h3><p>Practical assistance, document preparation, spreadsheets, presentations and office productivity.</p></article>
+          <article class="card"><div class="symbol">✦</div><h3>Photoshop & DTP</h3><p>Image editing, page layout, desktop publishing and creative document preparation.</p></article>
+          <article class="card"><div class="symbol">⌘</div><h3>Web Development</h3><p>HTML, CSS, JavaScript and PHP for website creation, updates and maintenance.</p></article>
+          <article class="card"><div class="symbol">▤</div><h3>Software & Databases</h3><p>Software development, application support, SQL and practical business solutions.</p></article>
+          <article class="card"><div class="symbol">◎</div><h3>Online Services</h3><p>Digital service workflows, website administration and online business support.</p></article>
+          <article class="card"><div class="symbol">▣</div><h3>Training & Coaching</h3><p>Online coaching and guidance in computer applications and IT-related subjects.</p></article>
+        </div>
+        <div style="margin-top:25px" class="skill-list" aria-label="Technical skills">
+          <span class="skill">MS Office</span><span class="skill">Photoshop</span><span class="skill">DTP</span>
+          <span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">JavaScript</span>
+          <span class="skill">PHP</span><span class="skill">SQL</span><span class="skill">Digital Marketing</span>
+          <span class="skill">Website Maintenance</span><span class="skill">Online Training</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">Professional journey</div>
+          <h2 class="section-title">Experience built across changing generations of technology.</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item"><div class="timeline-year">Since 1986</div><div><h3>IT Professional</h3><p>Professional work and continued involvement in computing, software, technology services and digital solutions.</p></div></article>
+          <article class="timeline-item"><div class="timeline-year">10 years</div><div><h3>EDP Manager – Mumbai</h3><p>Experience in Electronic Data Processing management and organisational computing operations.</p></div></article>
+          <article class="timeline-item"><div class="timeline-year">Nearly 30 years</div><div><h3>IT Training Institute</h3><p>Managed an IT training institute and taught a range of software packages to students and professionals.</p></div></article>
+          <article class="timeline-item"><div class="timeline-year">Present</div><div><h3>Independent IT Professional</h3><p>Open to freelance projects, online coaching, website and software work, office applications, DTP and other suitable IT assignments.</p></div></article>
+        </div>
       </div>
     </section>
 
     <section id="education">
-      <h2>Education</h2>
-      <ul class="timeline">
-        <li>
-          <span class="year">1986</span>
-          <div class="detail">
-            <h3>Diploma in Computer Management</h3>
-            <p>University of Bombay</p>
-          </div>
-        </li>
-        <li>
-          <span class="year">1985</span>
-          <div class="detail">
-            <h3>Bachelor of Science</h3>
-            <p>University of Calicut</p>
-          </div>
-        </li>
-      </ul>
-    </section>
-
-    <section id="projects">
-      <h2>Projects</h2>
-      <div class="project-list">
-
-        <div class="project">
-          <h3><a href="https://advocatejain.in/" target="_blank" rel="noopener">Advocate Jain</a></h3>
-          <p>A professional website for Advocate Jain.</p>
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">Education</div>
+          <h2 class="section-title">Academic foundation</h2>
         </div>
-
-        <div class="project">
-          <h3><a href="https://onlineserviceshub.in/" target="_blank" rel="noopener">Online Services Hub</a></h3>
-          <p>A personal initiative to provide online services — client requests are handled entirely from
-            their mobile phones.</p>
+        <div class="cards">
+          <article class="card"><div class="symbol">🎓</div><h3>Diploma in Computer Management</h3><p>University of Bombay · 1986</p></article>
+          <article class="card"><div class="symbol">🎓</div><h3>Bachelor of Science</h3><p>University of Calicut · 1985</p></article>
         </div>
-
-        <div class="project">
-          <h3><a href="https://hrpm.in/" target="_blank" rel="noopener">Human Resources Protection Movement (HRPM)</a>
-          </h3>
-          <p>Website enabling the admin to post news and manage (add or remove) members.</p>
-        </div>
-
-        <div class="project">
-          <h3>Kakadrushiti Digital E-paper</h3>
-          <ul>
-            <li><a href="https://geocities.ws/e-paper/" target="_blank" rel="noopener">Kakadrushiti Digital E-paper</a>
-            </li>
-            <li><a href="https://bennykavil-hue.github.io/Eveningpaper/" target="_blank" rel="noopener">സായാഹ്ന
-                വാർത്ത</a></li>
-          </ul>
-        </div>
-
-        <div class="project">
-          <h3>Digital Identities</h3>
-          <ul>
-            <li><a href="https://www.geocities.ws/johnsonpulluthi/" target="_blank" rel="noopener">Johnson Pulluthi</a>
-            </li>
-            <li><a href="https://www.geocities.ws/paulson/" target="_blank" rel="noopener">Paulson K K</a></li>
-            <li><a href="/mariyanaatham/" target="_blank" rel="noopener">Mariyanaatham (Old)</a></li>
-          </ul>
-        </div>
-
       </div>
     </section>
 
-    <section id="contact" class="contact-band">
-      <h2>Get in touch</h2>
-      <div class="availability-note">Available immediately &middot; work-from-home basis</div>
-      <p>Reach out for IT services, digital solutions, or online software training.</p>
-      <div class="contact-links">
-        <a href="mailto:bennykavil@gmail.com">bennykavil@gmail.com</a>
-        <a href="tel:+919745397722">+91 97453 97722</a>
+    <section class="soft-section" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">Selected work</div>
+          <h2 class="section-title">Websites and digital initiatives</h2>
+          <p>A selection of projects and online initiatives associated with my work.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project"><h3>Advocate Jain</h3><p>Professional website for a legal practitioner.</p><a class="text-link" href="https://advocatejain.in/" target="_blank" rel="noopener">Visit website ↗</a></article>
+          <article class="project"><h3>Online Services Hub</h3><p>Online service initiative designed to make client requests and interactions accessible through mobile phones.</p><a class="text-link" href="https://onlineserviceshub.in/" target="_blank" rel="noopener">Visit website ↗</a></article>
+          <article class="project"><h3>Human Resources Protection Movement</h3><p>Website with administration facilities for publishing news and managing membership records.</p><a class="text-link" href="https://hrpm.in/" target="_blank" rel="noopener">Visit website ↗</a></article>
+          <article class="project"><h3>Kakadrushiti Digital E-paper</h3><p>Digital newspaper publishing initiative using web technologies and structured news content.</p><a class="text-link" href="https://geocities.ws/e-paper/" target="_blank" rel="noopener">View e-paper ↗</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="teaching">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">Teaching & knowledge sharing</div>
+          <h2 class="section-title">Learn online. Build confidence. Use technology better.</h2>
+          <p>Explore my YouTube channels and get in touch for online coaching or one-to-one guidance.</p>
+        </div>
+        <div class="youtube-grid">
+          <article class="youtube"><div><h3>Abacus Intellimac</h3><p>Visit my YouTube channel.</p><a class="text-link" href="https://www.youtube.com/@abacusintellimac" target="_blank" rel="noopener">Open channel ↗</a></div><div class="yt-icon">▶</div></article>
+          <article class="youtube"><div><h3>Computer Tips & Shortcuts</h3><p>Computer tips, shortcuts and useful guidance.</p><a class="text-link" href="https://www.youtube.com/@Computertips-shortcuts" target="_blank" rel="noopener">Open channel ↗</a></div><div class="yt-icon">▶</div></article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="availability-box">
+          <div><div class="kicker" style="color:#a9e8e5">Freelance availability</div><h2>Have an IT project or need online coaching?</h2><p>I can spare <strong>3 to 5 hours daily</strong> for suitable freelance work, remote assignments, online coaching and IT-related projects. Let's discuss your requirements.</p></div>
+          <div class="hours"><strong>3–5 hours</strong><span>Available daily for freelance and online work</span><p style="margin-top:12px"><a class="btn btn-primary" href="https://wa.me/919745397722" target="_blank" rel="noopener">Start a Conversation</a></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">Get in touch</div>
+          <h2 class="section-title">Let's discuss how I can help.</h2>
+          <p>For freelance assignments, software and website work, online training or other IT-related requirements, please contact me.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-item"><small>Email</small><a href="mailto:bennykavil@gmail.com">bennykavil@gmail.com</a></div>
+          <div class="contact-item"><small>Phone / WhatsApp</small><a href="https://wa.me/919745397722" target="_blank" rel="noopener">+91 97453 97722</a></div>
+          <div class="contact-item"><small>Current profile</small><a href="https://bennykavil-hue.github.io/bennykavil/" target="_blank" rel="noopener">bennykavil-hue.github.io ↗</a></div>
+        </div>
       </div>
     </section>
   </main>
-
   <footer>
-    &copy; 2026 Benny Antony K. All rights reserved.
+    <div class="container">
+      <p><strong>Benny Antony K</strong> · IT Professional since 1986</p>
+      <p>Experience matters. Practical knowledge delivers. Technology creates possibilities.</p>
+      <p>© <span id="year"></span> Benny Antony K. All rights reserved.</p>
+    </div>
   </footer>
-
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
-
 </html>
